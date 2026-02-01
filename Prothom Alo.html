@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prothom Alo News</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="top-header logo-header">
+    <div class="logo">
+      <a href="https://www.prothomalo.com/">
+        <img src="prothom alo.jpg" alt="প্রথম আলো">
+      </a>
+    </div>
+  </header>
+
+  <header class="nav-header">
+    <div class="nav-container">
+
+      <nav class="nav-left">
+        <a href="https://www.prothomalo.com/collection/latest">সর্বশেষ</a>
+        <a href="https://www.prothomalo.com/bangladesh">বাংলাদেশ</a>
+        <a href="https://www.prothomalo.com/world">বিশ্ব</a>
+        <a href="https://www.prothomalo.com/sports">খেলা</a>
+        <a href="https://www.prothomalo.com/entertainment">বিনোদন</a>
+        <a href="https://www.prothomalo.com/chakri">চাকরি</a>
+        <a href="https://www.prothomalo.com/lifestyle">জীবনযাপন</a>
+        <a href="https://www.prothomalo.com/video">ভিডিও</a>
+      </nav>
+
+      <div class="nav-right">
+        <button class="icon-btn" type="button" title="Search"><span class="hide-sm">খুঁজুন</span></button>
+        <button class="icon-btn" type="button" title="E-paper"> <span class="hide-sm">ই-পেপার</span></button>
+        <button class="icon-btn" type="button" title="Language"> <span class="hide-sm">Eng</span></button>
+
+        <button id="openLogin" class="login-btn" type="button">Login</button>
+      </div>
+
+    </div>
+  </header>
+
+  <main class="container">
+
+    <aside class="left">
+      <div class="news-item">
+        <img src="Photo1.jpg" alt="">
+        <a href="https://www.bssnews.net/bangla/national/120549"><h4>গাজীপুরে নির্বাচনী সহিংসতা</h4></a>
+        <a href="https://www.bssnews.net/bangla/national/120549"><p>সংক্ষিপ্ত সংবাদ বিবরণ এখানে...</p></a>
+      </div>
+
+      <div class="news-item">
+        <img src="https://via.placeholder.com/120x80" alt="">
+        <h4>ভারতে ট্রেন দুর্ঘটনা</h4>
+        <p>সংক্ষিপ্ত সংবাদ বিবরণ...</p>
+      </div>
+    </aside>
+
+    <section class="center">
+      <div class="featured">
+        <img src="photo2.jpg" alt="">
+        <a href="https://www.prothomalo.com/sports/cricket/oqyd4enx8v">
+          <h2>বিশ্বকাপে খেলবে পাকিস্তান</h2>
+          <p>বিশ্বকাপ সংক্রান্ত বিস্তারিত সংবাদ এখানে...</p>
+        </a>
+      </div>
+
+      <div class="grid">
+        <div class="card">
+          <img src="photo3.jpg" alt="">
+          <a href="https://www.prothomalo.com/bangladesh/naojqftqmd"><h4>ভোট নিয়ে কী ভাবছেন তারা</h4></a>
+        </div>
+
+        <div class="card">
+          <img src="photo4.jpg" alt="">
+          <a href="https://www.prothomalo.com/bangladesh/3fb5ree03c"><h4>ভোররাতে ঢাকায় মৃদু ভূমিকম্প</h4></a>
+        </div>
+
+        <div class="card">
+          <img src="photo5.jpg" alt="">
+          <a href="https://www.prothomalo.com/bangladesh/nci3w2xq7q"><h4>গণমাধ্যম ও সম্প্রচার কমিশন অধ্যাদেশের খসড়া নিয়ে....</h4></a>
+        </div>
+      </div>
+    </section>
+
+    <aside class="right">
+      <div class="side-news">
+        <img src="photo6.jpg" alt="">
+        <a href="https://www.prothomalo.com/business/economics/x53m9avpd0">
+          <p>নির্বাচনের ৩ দিন আগে যুক্তরাষ্ট্রের সঙ্গে শুল্ক</p>
+        </a>
+      </div>
+    </aside>
+
+  </main>
+
+  <footer>2026 News Portal</footer>
+
+  <div id="loginModal" class="modal" aria-hidden="true">
+    <div class="modal-card" role="dialog" aria-modal="true">
+      <div class="modal-header">
+        <h3>Login</h3>
+        <button id="closeLogin" class="close-btn" type="button">✕</button>
+      </div>
+
+      <form id="loginForm" class="modal-body">
+        <label>
+          Username
+          <input id="username" type="text" placeholder="Enter username" required>
+        </label>
+
+        <label>
+          Password
+          <input id="password" type="password" placeholder="Enter password" required>
+        </label>
+
+        <button class="submit-btn" type="submit">Log in</button>
+        <p id="loginMsg" class="msg"></p>
+
+        <p class="hint">
+          Demo: <b>admin</b> / <b>1234</b>
+        </p>
+      </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
